@@ -37,8 +37,12 @@ end
 | 🔥 **[firebox.no](https://firebox.no)** | Creative coding, games, interactive visuals and physics in the browser |
 | 📬 **[flok.kr](https://flok.kr)** | Group messaging over email: one address, every member, no app required |
 | 🧱 **[libmc](https://github.com/sangar/libmc)** | A small foundation library for C: arenas, length-carrying strings, JSON/YAML and a portable platform layer |
+| 🪟 **[libtui](https://github.com/sangar/libtui)** | A retained-mode terminal UI library on top of libmc: layout, widgets, themes and images |
+| 💬 **[imcg](https://github.com/sangar/imcg)** | iMessage in the terminal on macOS: read, watch and send, full-screen or from scripts |
 | 🔎 **[eind](https://github.com/sangar/eind)** | Instant file search for the terminal and launchers, answering in milliseconds |
 | 📟 **[bprocs](https://github.com/sangar/bprocs)** | A btop-style process manager for the terminal: run, watch and attach to a project's servers and workers |
+| ⚙️ **[initctl](https://github.com/sangar/initctl)** | One CLI and terminal UI for launchd and systemd: list, inspect, start and stop services |
+| 🔌 **[openview](https://github.com/sangar/openview)** | See who is listening on which port, and stop it |
 | 🎨 **[tweak](https://github.com/sangar/tweak)** | Turns tweakcn themes into native theme code for SwiftUI, Jetpack Compose, Flutter and JSON |
 | ☁️ **[dbox](https://github.com/sangar/dbox)** | Keep a local folder in sync with S3-compatible buckets, Dropbox style |
 | 🌦️ **[yr_forecast](https://github.com/sangar/yr_forecast)** · **[tidal](https://github.com/sangar/tidal)** · **[celestial](https://github.com/sangar/celestial)** | Weather, tides and sunrise for the Norwegian coast, in Ruby |
